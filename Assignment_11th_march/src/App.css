@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.app {
+  text-align: center;
+}
+
+.container {
+  padding: 40px;
+}
+
+.page {
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #1e293b;
+}
+
+p {
+  color: #475569;
+}

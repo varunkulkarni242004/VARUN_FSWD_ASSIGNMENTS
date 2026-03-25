@@ -1,0 +1,43 @@
+Assignment:Internet Explorer and draw and explain the client-server architecture and trace what happens when you open a website.
+
+Internet (Client–Server Architecture) diagram:
+│
+├── Client (User Side)
+│   ├── Web Browser (Chrome, Edge)
+│   ├── User Input (URL)
+│   └── Sends HTTP Request
+│
+├── DNS (Domain Name System)
+│   ├── Receives Domain Name
+│   └── Returns IP Address
+│
+├── Network Layer (Internet)
+│   ├── TCP Connection
+│   └── HTTPS Secure Communication
+│
+├── Server (Host System)
+│   ├── Web Server (Apache, Nginx)
+│   ├── Application Server
+│   ├── Database (optional)
+│   └── Processes Request
+│
+├── Response
+│   ├── HTML
+│   ├── CSS
+│   ├── JavaScript
+│   └── Media Files
+│
+└── Browser Rendering
+    ├── Parse HTML
+    ├── Apply CSS
+    ├── Execute JavaScript
+    └── Display Webpage
+
+
+
+Outcome:
+When a user opens a website, the process begins at the client side, where the user enters a URL into a web browser such as Chrome or Edge. The browser then sends a request to access the desired webpage. However, before reaching the server, the request must go through the DNS (Domain Name System), which converts the human-readable domain name into a machine-readable IP address. This step is essential because computers communicate using IP addresses rather than domain names.
+
+Once the IP address is obtained, the request travels through the network layer (internet), where a connection is established using protocols like TCP for reliable communication and HTTPS for secure data transfer. After the connection is successfully set up, the request reaches the server, which is responsible for handling and processing it. The server may involve a web server, application server, and database, all working together to retrieve or generate the required content.
+
+After processing the request, the server sends back a response containing files such as HTML, CSS, JavaScript, and media elements. These files are then received by the browser, which performs the final step called browser rendering. In this stage, the browser parses the HTML structure, applies CSS for styling, and executes JavaScript to add interactivity, ultimately displaying the complete webpage to the user.

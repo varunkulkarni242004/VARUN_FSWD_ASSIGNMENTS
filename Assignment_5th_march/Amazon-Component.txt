@@ -1,0 +1,35 @@
+App
+ ├── Navbar
+ │    ├── Logo
+ │    ├── Search Bar
+ │    ├── Location Selector
+ │    ├── Account Menu
+ │    ├── Cart Icon
+ │
+ ├── Banner / Hero Section
+ │    ├── Carousel Images
+ │
+ ├── Product Section
+ │    ├── Product Card
+ │    │    ├── Image
+ │    │    ├── Title
+ │    │    ├── Price
+ │    │    ├── Rating
+ │    │
+ │    ├── Product Card
+ │    ├── Product Card
+ │
+ ├── Sidebar (optional)
+ │    ├── Filters
+ │    ├── Categories
+ │
+ ├── Footer
+ │    ├── Links
+ │    ├── Contact Info
+ │    ├── Social Icons
+
+
+ 
+ 
+ Description of above website:
+

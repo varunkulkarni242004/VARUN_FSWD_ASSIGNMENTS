@@ -1,0 +1,108 @@
+/* Using a classic Serif/Sans-Serif combo for a more grounded feel */
+body {
+    background-color: #d1d8e0; /* Solid, neutral background */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* 1. INTERMEDIATE LAYOUT: The "Container" approach */
+.profile-card {
+    background: #ffffff;
+    width: 500px;
+    border: 1px solid #a5b1c2; /* Defined border */
+    border-radius: 4px; /* Slight rounding, not "bubbles" */
+    box-shadow: 10px 10px 0px #4b6584; /* Hard "Retrospective" shadow */
+    overflow: hidden; /* Ensures the header stays inside the corners */
+}
+
+/* 2. HEADER SECTION: Using a solid color block */
+.profile-header {
+    background: #2d98da;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 5px solid #20bf6b; /* Accent border */
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border: 4px solid white;
+    /* No border-radius makes it a classic square, or use 10% for soft square */
+    border-radius: 8px; 
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 3. CONTENT SPACING: Using specific margins for a "Clean Paper" look */
+.content-area {
+    padding: 30px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #4b6584;
+    text-transform: uppercase;
+    border-bottom: 2px solid #d1d8e0;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.8;
+    color: #444;
+}
+
+/* 4. INTERMEDIATE LISTS: Custom bullet points */
+ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #2d98da;
+    font-weight: bold;
+}
+
+li span {
+    color: #444;
+    font-weight: normal;
+}
+
+/* 5. INTERMEDIATE LINKS: The "Button Group" */
+.links {
+    margin-top: 30px;
+    display: flex;
+    gap: 0; /* Removing gap for a connected button group */
+}
+
+.links a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    background: #4b6584;
+    color: white;
+    padding: 15px 0;
+    font-size: 14px;
+    border-right: 1px solid #ffffff33;
+    transition: background 0.2s;
+}
+
+.links a:last-child {
+    border-right: none;
+}
+
+.links a:hover {
+    background: #2d98da;
+    text-decoration: underline;
+}
